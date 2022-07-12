@@ -4,11 +4,15 @@ Also consulted various guides for "creating react apps without Create React App"
 
 ## Javascript
 
+[JavaScript: The Definitive Guide](https://learning.oreilly.com/library/view/javascript-the-definitive/9781491952016/) is an excellent and comprehensive book covering all things Javascript. I am currently working through it to help me put together the JS cheat-sheet in this repo.
+
 ## NodeJS
 
 And `npm`, `npx`, `nvm`.
 
 ## React
+
+[React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning is a massive course and covers many of the key features of modern React development with tasters of lots of related topics including testing and React-based frameworks. The presenter of this course has written a book, an early preview of which is also [available on O'Reilly Learning](https://learning.oreilly.com/library/view/react-js-key/9781803234502/).
 
 ## Compilation / Transpilation
 
@@ -38,4 +42,6 @@ Cypress is another testing library mentioned, specifically targeting end-to-end 
 
 ### Test Driven Development
 
-and Functional Programming...
+[Test-Driven Development for JavaScript](https://learning.oreilly.com/videos/test-driven-development-for/9780137864591/) course is available on O'Reilly Learning and is an ok introduction to testing with jest.
+
+Also maybe worth learning about Functional Programming and creating pure functions for easier testing.
