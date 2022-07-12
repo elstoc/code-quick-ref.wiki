@@ -12,7 +12,7 @@ And `npm`, `npx`, `nvm`.
 
 ## React
 
-[React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning is a massive course and covers many of the key features of modern React development with tasters of lots of related topics including testing and React-based frameworks. The github project featuring code from this course is [here](https://github.com/academind/react-complete-guide-code/tree/master) (for some reason it's not well signposted in the course itself). The presenter of this course has written a book, an early preview of which is also [available on O'Reilly Learning](https://learning.oreilly.com/library/view/react-js-key/9781803234502/).
+[React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning is a massive course and covers many of the key features of modern React development with tasters of lots of related topics including testing and React-based frameworks. The github project featuring code from this course is [here](https://github.com/academind/react-complete-guide-code/tree/master) (or [here](https://github.com/PacktPublishing/React---The-Complete-Guide-includes-Hooks-React-Router-and-Redux-Second-Edition) in a slightly different format). The presenter of this course has written a book, an early preview of which is also [available on O'Reilly Learning](https://learning.oreilly.com/library/view/react-js-key/9781803234502/).
 
 The Beta version of the [Learn React](https://beta.reactjs.org/learn) is also excellent, as is [this cheat sheet](https://www.freecodecamp.org/news/the-react-cheatsheet/) -- some of which I might precis here.
 
