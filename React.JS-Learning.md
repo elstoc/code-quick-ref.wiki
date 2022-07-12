@@ -1,5 +1,7 @@
 This is a sprawling random list of things to learn about building web apps with Javascript and React. A lot of the packages referenced here were found by running [`create-react-app`](https://create-react-app.dev) (CRA) and then [ejecting it](https://create-react-app.dev/docs/available-scripts#npm-run-eject), reviewing the resulting `package.json` file, and discarding the things that seemed unnecessary.
 
+Also consulted various guides for "creating react apps without Create React App", such as [this one](https://blog.bitsrc.io/create-react-app-without-create-react-app-b0a5806a92).
+
 ## Javascript
 
 ## NodeJS
