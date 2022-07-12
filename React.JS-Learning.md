@@ -30,7 +30,7 @@ ESLint
 
 Use [`jest`](https://jestjs.io) alongside the [React Testing Library (`@testing-library/react`)](https://testing-library.com/docs/react-testing-library/intro/). Older projects might use [Enzyme](https://enzymejs.github.io/enzyme/) but RTL is considered the more modern way to do things and it aims to persuade you to test in a more user-oriented way (rather than testing component internals like state/props).
 
-For testing hooks, you can use the [React Hooks Testing Library](https://react-hooks-testing-library.com) -- package `@testing-library/react-hooks`.
+For testing hooks, you can use the [React Hooks Testing Library (`@testing-library/react-hooks`)](https://react-hooks-testing-library.com).
 
 The following will also be necessary for full DOM/user-interaction testing: [`@testing-library/jest-dom`](https://testing-library.com/docs/ecosystem-jest-dom), [`@testing-library/user-event`](https://testing-library.com/docs/user-event/intro) (see [here](https://www.npmjs.com/org/testing-library) for a full list of the testing-library packages).
 
