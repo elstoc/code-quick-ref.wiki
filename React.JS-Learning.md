@@ -2,6 +2,10 @@ This is a sprawling random list of things to learn about building web apps with 
 
 ## Javascript
 
+## NodeJS
+
+And `npm`, `npx`, `nvm`.
+
 ## React
 
 ## Compilation / Transpilation
