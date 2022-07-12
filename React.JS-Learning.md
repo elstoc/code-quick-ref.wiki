@@ -1,4 +1,4 @@
-This is a sprawling random list of things to learn about building web apps with Javascript and React. A lot of the packages referenced here were found by running [`create-react-app`](https://create-react-app.dev) and then [ejecting it](https://create-react-app.dev/docs/available-scripts#npm-run-eject) and then reviewing the resulting `package.json` file, and discarding the things that seemed unnecessary.
+This is a sprawling random list of things to learn about building web apps with Javascript and React. A lot of the packages referenced here were found by running [`create-react-app`](https://create-react-app.dev) (CRA) and then [ejecting it](https://create-react-app.dev/docs/available-scripts#npm-run-eject), reviewing the resulting `package.json` file, and discarding the things that seemed unnecessary.
 
 ## Javascript
 
@@ -14,8 +14,7 @@ Babel
 
 ## Running a Development Environment
 
-- "Hot Reloading" using [`react-refresh-webpack-plugin`](https://github.com/pmmmwh/react-refresh-webpack-plugin) allows a live site to be refreshed on code update, while retaining state.
-
+- CRA uses [`webpack-dev-server`](https://github.com/webpack/webpack-dev-server) to run its development server and appears to use [`react-refresh-webpack-plugin`](https://github.com/pmmmwh/react-refresh-webpack-plugin) to perform "hot reloading" -- allowing a live site to be refreshed on code update, while retaining state.
 
 ## Linters
 
