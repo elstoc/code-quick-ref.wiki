@@ -10,11 +10,11 @@ Babel
 
 ## Bundlers
 
-- [webpack](https://webpack.js.org/concepts/plugins/)
+- [`webpack`](https://webpack.js.org/concepts/plugins/)
 
 ## Running a Development Environment
 
-- "Hot Reloading" using [react-refresh-webpack-plugin](https://github.com/pmmmwh/react-refresh-webpack-plugin) allows a live site to be refreshed on code update, while retaining state.
+- "Hot Reloading" using [`react-refresh-webpack-plugin`](https://github.com/pmmmwh/react-refresh-webpack-plugin) allows a live site to be refreshed on code update, while retaining state.
 
 
 ## Linters
@@ -23,11 +23,11 @@ ESLint
 
 ## Testing
 
-Use [Jest](https://jestjs.io) alongside the [React Testing Library (RTL)](https://testing-library.com/docs/react-testing-library/intro/) -- packages `jest` and `@testing-library/react` respectively. Older projects might use [Enzyme](https://enzymejs.github.io/enzyme/) but RTL is considered the more modern way to do things and it aims to persuade you to test in a more user-oriented way (rather than testing component internals like state/props).
+Use [`jest`](https://jestjs.io) alongside the [React Testing Library (`@testing-library/react`)](https://testing-library.com/docs/react-testing-library/intro/). Older projects might use [Enzyme](https://enzymejs.github.io/enzyme/) but RTL is considered the more modern way to do things and it aims to persuade you to test in a more user-oriented way (rather than testing component internals like state/props).
 
 For testing hooks, you can use the [React Hooks Testing Library](https://react-hooks-testing-library.com) -- package `@testing-library/react-hooks`.
 
-The following will also be necessary for full DOM/user-interaction testing: [`@testing-library/jest-dom`](https://testing-library.com/docs/ecosystem-jest-dom), [`@testing-library/user-event`](https://testing-library.com/docs/user-event/intro) (see [here](https://www.npmjs.com/org/testing-library) for a full list).
+The following will also be necessary for full DOM/user-interaction testing: [`@testing-library/jest-dom`](https://testing-library.com/docs/ecosystem-jest-dom), [`@testing-library/user-event`](https://testing-library.com/docs/user-event/intro) (see [here](https://www.npmjs.com/org/testing-library) for a full list of the testing-library packages).
 
 Cypress is another testing library mentioned, specifically targeting end-to-end testing. Is it worth looking at this?
 
