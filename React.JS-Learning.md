@@ -2,6 +2,8 @@ This is a sprawling random list of things to learn about building web apps with 
 
 Also consulted various guides for "creating react apps without Create React App", such as [this one](https://blog.bitsrc.io/create-react-app-without-create-react-app-b0a5806a92).
 
+Please note that while there are online courses covering many of these subjects, many of them become out-of-date very quickly -- often the home websites of the tools/libraries themselves provide the best and most up-to-date learning resources. What most people need is some sort of ordered list of things to learn.
+
 ## JavaScript
 
 [JavaScript: The Definitive Guide](https://learning.oreilly.com/library/view/javascript-the-definitive/9781491952016/) is an excellent and comprehensive book covering all things Javascript. I am currently working through it to help me put together the JS cheat-sheets in this repo.
@@ -50,6 +52,8 @@ CRA uses [`webpack-dev-server`](https://github.com/webpack/webpack-dev-server) t
 
 `parcel` has [its own development server](https://parceljs.org/features/development/) with similar features.
 
+## Code Splitting and Lazy Loading
+
 ## Linters
 
 Linting is the automated checking of your source code for programmatic and stylistic errors. This is done by using a lint tool (otherwise known as linter). JavaScript code is commonly linted using [`ESLint`](https://eslint.org), which also provides plugins for most IDEs (such as VSCode).
@@ -92,7 +96,9 @@ If you build your own pure, reusable library of components, you can manage them 
 
 ## Server-side Rendering and Next.JS
 
-[Next.JS](https://nextjs.org) is a React framework that blurs the lines between the server and the client and allows pages to be partially or fully rendered on the server. [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning provides a good introduction to Next.JS.
+[Next.JS](https://nextjs.org) is a React framework that blurs the lines between the server and the client and allows pages to be partially or fully rendered on the server. Like CRA, it bundles together many of the utilities discussed on this page (transpilation, bundling, dev server, code splitting) and therefore constitues a more "complete" development environment.
+
+[React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning provides a good introduction to Next.JS.
 
 ## Developing Server APIs
 
