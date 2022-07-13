@@ -68,6 +68,8 @@ The following will also be necessary for full DOM/user-interaction testing: [`@t
 
 Cypress is another testing library mentioned, specifically targeting end-to-end testing. Is it worth looking at this?
 
+[This course](https://learning.oreilly.com/library/view/simplify-testing-with/9781800564459/) might be worth a look.
+
 ### Test Driven Development
 
 [Test-Driven Development for JavaScript](https://learning.oreilly.com/videos/test-driven-development-for/9780137864591/) course is available on O'Reilly Learning and is an ok introduction to testing with jest.
