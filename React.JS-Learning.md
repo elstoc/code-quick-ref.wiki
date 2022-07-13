@@ -66,9 +66,9 @@ For testing hooks, you can use the [React Hooks Testing Library (`@testing-libra
 
 The following will also be necessary for full DOM/user-interaction testing: [`@testing-library/jest-dom`](https://testing-library.com/docs/ecosystem-jest-dom), [`@testing-library/user-event`](https://testing-library.com/docs/user-event/intro) (see [here](https://www.npmjs.com/org/testing-library) for a full list of the testing-library packages).
 
-Cypress is another testing library mentioned, specifically targeting end-to-end testing. Is it worth looking at this?
-
 [This course](https://learning.oreilly.com/library/view/simplify-testing-with/9781800564459/) might be worth a look.
+
+_Cypress is another testing library I've seen mentioned, specifically targeting end-to-end testing. Is it worth looking at this?_
 
 ### Test Driven Development
 
