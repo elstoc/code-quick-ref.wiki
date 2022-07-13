@@ -6,15 +6,29 @@ Also consulted various guides for "creating react apps without Create React App"
 
 [JavaScript: The Definitive Guide](https://learning.oreilly.com/library/view/javascript-the-definitive/9781491952016/) is an excellent and comprehensive book covering all things Javascript. I am currently working through it to help me put together the JS cheat-sheets in this repo.
 
+As well as exhaustive coverage of the JavaScript language and standard library, it also provides good summaries of some of the other subjects covered here, such as JavaScript in web browsers, NodeJS, and various tools and extensions (Linting, Unit Testing, Package Management, Code Bundling and Transpilation, JSX).
+
+## TypeScript
+
+TypeScript is a strict syntactical superset of JavaScript and adds optional static typing to the language. [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning, gives a good, albeit brief, overview of TypeScript.
+
 ## NodeJS
 
 And `npm`, `npx`, `nvm`.
 
 ## React
 
-[React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning is a massive course and covers many of the key features of modern React development with tasters of lots of related topics including testing and React frameworks. The github project featuring code from this course is [here](https://github.com/academind/react-complete-guide-code/tree/master) (or [here](https://github.com/PacktPublishing/React---The-Complete-Guide-includes-Hooks-React-Router-and-Redux-Second-Edition) in a slightly different format). The presenter of this course has written a book, an early preview of which is also [available on O'Reilly Learning](https://learning.oreilly.com/library/view/react-js-key/9781803234502/).
+[React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning is a massive course and covers many of the key features of modern React development (including a basic JavaScript refresher section) with tasters of lots of related topics including testing and React frameworks. The github project featuring code from this course is [here](https://github.com/academind/react-complete-guide-code/tree/master) (or [here](https://github.com/PacktPublishing/React---The-Complete-Guide-includes-Hooks-React-Router-and-Redux-Second-Edition) in a slightly different format).
+
+Examples of some other non-React subjects covered in this course are: Redux, Next.JS, Http Requests, CSS animations, React Testing, TypeScript. Most of these are just "tasters" to get you thinking about other approaches to problems.
+
+The presenter of this course has written a book, an early preview of which is also [available on O'Reilly Learning](https://learning.oreilly.com/library/view/react-js-key/9781803234502/).
 
 The Beta version of the official [Learn React](https://beta.reactjs.org/learn) site gives a great summary, as does [this cheat sheet](https://www.freecodecamp.org/news/the-react-cheatsheet/) -- some of which I might precis in this repo.
+
+## Routing
+
+React Router is well covered in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning.
 
 ## Compilation / Transpilation
 
@@ -70,11 +84,15 @@ If you need to test your UI independently from your API (either for automated te
 
 ## Global State Management
 
-Most React projects make use of global state in some form or another. [React context](https://reactjs.org/docs/context.html) can be used for this, but has some limitations, so state management packages like [`redux`](https://redux.js.org) or [`recoil`](https://recoiljs.org).
+Most React projects make use of global state in some form or another. [React context](https://reactjs.org/docs/context.html) can be used for this, but has some limitations, so state management packages like [`redux`](https://redux.js.org) or [`recoil`](https://recoiljs.org). Summaries of React Context and Redux are provided in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning.
 
 ## Building Component Libraries
 
 If you build your own pure, reusable library of components, you can manage them with Component Library tools such as [`storybook`](https://storybook.js.org) and [`ladle`](https://ladle.dev).
+
+## Server-side Rendering and Next.JS
+
+[Next.JS](https://nextjs.org) is a React framework that blurs the lines between the server and the client and allows pages to be partially or fully rendered on the server. [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning provides a good introduction to Next.JS.
 
 ## Developing Server APIs
 
