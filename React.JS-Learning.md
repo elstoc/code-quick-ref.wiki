@@ -47,3 +47,13 @@ Cypress is another testing library mentioned, specifically targeting end-to-end 
 [Test-Driven Development for JavaScript](https://learning.oreilly.com/videos/test-driven-development-for/9780137864591/) course is available on O'Reilly Learning and is an ok introduction to testing with jest.
 
 Also maybe worth learning about Functional Programming and creating pure functions for easier testing.
+
+## Interacting with APIs
+
+- [`axios`](https://axios-http.com/docs/intro) is a promise-based http client that is often used to communicate with REST services
+- [`react-query`](https://tanstack.com/query/v4/?from=reactQueryV3&original=https://react-query-v3.tanstack.com/) is "the missing data-fetching library for React, but in more technical terms, it makes fetching, caching, synchronizing and updating server state in your React applications a breeze".
+- For graphql APIs, [`graphql-request`](https://github.com/prisma-labs/graphql-request) can be easily integrated with react-query.
+
+## Global State Management
+
+Most React projects make use of global state in some form or another. [React global context]() can be used for this, but has some limitations, so state management packages like [`redux`](https://redux.js.org) or [`recoil`](https://recoiljs.org).
