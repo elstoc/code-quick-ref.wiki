@@ -30,7 +30,7 @@ The Beta version of the official [Learn React](https://beta.reactjs.org/learn) s
 
 ## Routing
 
-React Router is well covered in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning.
+React Router is well covered in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning. There is some interesting stuff coming up in the next version of React Router -- see [here](https://remix.run/blog/remixing-react-router).
 
 ## Compilation / Transpilation
 
