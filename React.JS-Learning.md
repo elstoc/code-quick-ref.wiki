@@ -20,9 +20,7 @@ And `npm`, `npx`, `nvm`.
 
 ## React
 
-[React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning is a massive course and covers many of the key features of modern React development (including a basic JavaScript refresher section) with tasters of lots of related topics including testing and React frameworks. The github project featuring code from this course is [here](https://github.com/academind/react-complete-guide-code/tree/master) (or [here](https://github.com/PacktPublishing/React---The-Complete-Guide-includes-Hooks-React-Router-and-Redux-Second-Edition) in a slightly different format).
-
-Examples of some other non-React subjects covered in this course are: Redux, Next.JS, Http Requests, CSS animations, React Testing, TypeScript. Most of these are just "tasters" to get you thinking about other approaches to problems.
+[React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning is a massive course and covers many of the key features of modern React development (including a basic JavaScript refresher section) with tasters of lots of related topics including testing and React frameworks. Examples of some other non-React subjects covered in this course are: Redux, Next.JS, Http Requests, CSS animations, React Testing, TypeScript. Most of these are just "tasters" to get you thinking about other approaches to problems.
 
 The presenter of this course has written a book, an early preview of which is also [available on O'Reilly Learning](https://learning.oreilly.com/library/view/react-js-key/9781803234502/).
 
