@@ -33,7 +33,7 @@ This is quite tightly coupled with your choice of Build Tool, as the build tools
 
 ## Linters
 
-ESLint
+Linting is the automated checking of your source code for programmatic and stylistic errors. This is done by using a lint tool (otherwise known as linter). JavaScript code is commonly linted using [`ESLint`](https://eslint.org), which also provides plugins for most IDEs (such as VSCode).
 
 ## Testing
 
