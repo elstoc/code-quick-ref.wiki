@@ -2,7 +2,7 @@ This is a sprawling random list of things to learn about building web apps with 
 
 Also consulted various guides for "creating react apps without Create React App", such as [this one](https://blog.bitsrc.io/create-react-app-without-create-react-app-b0a5806a92).
 
-## Javascript
+## JavaScript
 
 [JavaScript: The Definitive Guide](https://learning.oreilly.com/library/view/javascript-the-definitive/9781491952016/) is an excellent and comprehensive book covering all things Javascript. I am currently working through it to help me put together the JS cheat-sheet in this repo.
 
@@ -12,21 +12,24 @@ And `npm`, `npx`, `nvm`.
 
 ## React
 
-[React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning is a massive course and covers many of the key features of modern React development with tasters of lots of related topics including testing and React-based frameworks. The github project featuring code from this course is [here](https://github.com/academind/react-complete-guide-code/tree/master) (or [here](https://github.com/PacktPublishing/React---The-Complete-Guide-includes-Hooks-React-Router-and-Redux-Second-Edition) in a slightly different format). The presenter of this course has written a book, an early preview of which is also [available on O'Reilly Learning](https://learning.oreilly.com/library/view/react-js-key/9781803234502/).
+[React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning is a massive course and covers many of the key features of modern React development with tasters of lots of related topics including testing and React frameworks. The github project featuring code from this course is [here](https://github.com/academind/react-complete-guide-code/tree/master) (or [here](https://github.com/PacktPublishing/React---The-Complete-Guide-includes-Hooks-React-Router-and-Redux-Second-Edition) in a slightly different format). The presenter of this course has written a book, an early preview of which is also [available on O'Reilly Learning](https://learning.oreilly.com/library/view/react-js-key/9781803234502/).
 
-The Beta version of the official [Learn React](https://beta.reactjs.org/learn) site gives a great summary, as does [this cheat sheet](https://www.freecodecamp.org/news/the-react-cheatsheet/) -- some of which I might precis here.
+The Beta version of the official [Learn React](https://beta.reactjs.org/learn) site gives a great summary, as does [this cheat sheet](https://www.freecodecamp.org/news/the-react-cheatsheet/) -- some of which I might precis in this repo.
 
 ## Compilation / Transpilation
 
-Babel
+- [`babel`](https://babeljs.io) is a transpiler that is mainly used to convert [ECMAScript 2015+](https://en.wikipedia.org/wiki/ECMAScript#6th_Edition_%E2%80%93_ECMAScript_2015) (ES6+) code into a backwards compatible version of JavaScript that can be run by older JavaScript engines. For React applications it also converts JSX code into JavaScript and can also inject polyfills to support features that are entirely missing from JS environments.
 
-## Bundlers
+## Build Tools / Bundlers
 
-- [`webpack`](https://webpack.js.org/concepts/plugins/)
+- [`webpack`](https://webpack.js.org/concepts/plugins/) is used by CRA but others, such as [`parcel`](https://parceljs.org), can also be used.
 
 ## Running a Development Environment
 
-- CRA uses [`webpack-dev-server`](https://github.com/webpack/webpack-dev-server) to run its development server and appears to use [`react-refresh-webpack-plugin`](https://github.com/pmmmwh/react-refresh-webpack-plugin) to perform "hot reloading" -- allowing a live site to be refreshed on code update, while retaining state.
+This is quite tightly coupled with your choice of Build Tool, as the build tools often include dev servers and their own methods of performing hot reloading/refreshing (to allow the development version of the site to update whenever the code changes, while retaining state).
+
+- CRA uses [`webpack-dev-server`](https://github.com/webpack/webpack-dev-server) to run its development server and appears to use [`react-refresh-webpack-plugin`](https://github.com/pmmmwh/react-refresh-webpack-plugin) to perform "hot reloading".
+- `parcel` has [its own development server](https://parceljs.org/features/development/) with similar features.
 
 ## Linters
 
@@ -54,6 +57,14 @@ Also maybe worth learning about Functional Programming and creating pure functio
 - [`react-query`](https://tanstack.com/query/v4/?from=reactQueryV3&original=https://react-query-v3.tanstack.com/) is "the missing data-fetching library for React, but in more technical terms, it makes fetching, caching, synchronizing and updating server state in your React applications a breeze".
 - For graphql APIs, [`graphql-request`](https://github.com/prisma-labs/graphql-request) can be easily integrated with react-query.
 
+### Mocking APIs
+
+If you need to test your UI independently from your API (either for automated testing purposes or because your API isn't ready yet) consider creating a mocked version of your API calls that you can place into a React context. You can then wrap your tests in the mock API context for more predictable results (and so that you don't accidentally modify actual testing databases on the server). When you are ready to use the actual API, all you need to do is wrap the app in your "real" API context and you're done.
+
 ## Global State Management
 
 Most React projects make use of global state in some form or another. [React context](https://reactjs.org/docs/context.html) can be used for this, but has some limitations, so state management packages like [`redux`](https://redux.js.org) or [`recoil`](https://recoiljs.org).
+
+## Building Component Libraries
+
+If you build your own pure, reusable library of components, you can manage them with Component Library tools such as [`storybook`](https://storybook.js.org) and [`ladle`](https://ladle.dev).
