@@ -20,17 +20,17 @@ The Beta version of the official [Learn React](https://beta.reactjs.org/learn) s
 
 [`babel`](https://babeljs.io) is a transpiler that is mainly used to convert [ECMAScript 2015+](https://en.wikipedia.org/wiki/ECMAScript#6th_Edition_%E2%80%93_ECMAScript_2015) (ES6+) code into a backwards compatible version of JavaScript that can be run by older JavaScript engines. For React applications it also converts JSX code into JavaScript and can also inject polyfills to support features that are entirely missing from JS environments.
 
-Also, see the section below for more information.
+As time goes on many of these steps become less and less necessary (due to increased browser support) and a lot of the modern build tools (see below) now include JSX transpilation out-of-the-box.
 
 ## Build Tools / Bundlers
 
-[`webpack`](https://webpack.js.org/concepts/plugins/) is used by CRA and is very widely used, but requires configuration and plugins for use with React. Other bundlers attempt to reduce this configuration overhead -- for example, [`parcel`](https://parceljs.org) bills itself as fast and "configuration-free", and also incorporates a transpiler. Alternatively, tools like [`grunt`](https://gruntjs.com) and [`gulp`](https://gulpjs.com) also allow you to automate build workflow.
+CRA uses [`webpack`](https://webpack.js.org/concepts/plugins/), which is very popular, but requires configuration and plugins for use with React. Other bundlers attempt to reduce this configuration overhead -- for example, [`parcel`](https://parceljs.org) bills itself as fast and "configuration-free" (and also incorporates a transpiler). Alternatively, tools like [`grunt`](https://gruntjs.com) and [`gulp`](https://gulpjs.com) also allow you to automate build workflow.
 
-There appear to be a lot of new players here (such as esbuild, snowpack, vite, wmr), all with slightly different build approaches -- see [this post](https://css-tricks.com/comparing-the-new-generation-of-build-tools/) for a nice summary.
+There appear to be a lot of new players in this area (such as [esbuild](https://esbuild.github.io), [snowpack](https://www.snowpack.dev), [vite](https://vitejs.dev), [wmr](https://wmr.dev/docs/)), all with slightly different build approaches -- see [this post](https://css-tricks.com/comparing-the-new-generation-of-build-tools/) for a nice comparison.
 
 ## Running a Development Environment
 
-This is quite tightly coupled with your choice of Build Tool, as the build tools often include dev servers and their own methods of performing hot reloading/refreshing (to allow the development version of the site to update whenever the code changes, while retaining state).
+This is quite tightly coupled with your choice of Build Tool, as most of the build tools listed above also include dev servers and their own methods of performing hot reloading/refreshing (to allow the development version of the site to update whenever the code changes, while retaining state).
 
 CRA uses [`webpack-dev-server`](https://github.com/webpack/webpack-dev-server) to run its development server and appears to use [`react-refresh-webpack-plugin`](https://github.com/pmmmwh/react-refresh-webpack-plugin) to perform "hot reloading".
 
@@ -76,6 +76,6 @@ Most React projects make use of global state in some form or another. [React con
 
 If you build your own pure, reusable library of components, you can manage them with Component Library tools such as [`storybook`](https://storybook.js.org) and [`ladle`](https://ladle.dev).
 
-## Developing APIs
+## Developing Server APIs
 
 I'm currently working through [GraphQL in Action](https://learning.oreilly.com/library/view/graphql-in-action/9781617295683/) from O'Reilly Learning and working on my own database/API using [MongoDB](https://www.mongodb.com/languages/mongodb-with-nodejs) and [Apollo Server Express](https://www.apollographql.com/docs/apollo-server/integrations/middleware/#apollo-server-express). 
