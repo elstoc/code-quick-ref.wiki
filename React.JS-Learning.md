@@ -96,13 +96,19 @@ Most React projects make use of global state in some form or another. [React con
 
 If you build your own pure, reusable library of components, you can manage them with Component Library tools such as [`storybook`](https://storybook.js.org) and [`ladle`](https://ladle.dev).
 
-## Server-side Rendering and Next.JS
+## Frameworks
+
+### Next.JS
 
 [Next.JS](https://nextjs.org) is a React framework that blurs the lines between the server and the client and allows pages to be partially or fully rendered on the server. Like CRA, it bundles together many of the utilities discussed on this page (transpilation, bundling, dev server, code splitting) and therefore constitues a more "complete" development environment.
 
 [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning provides a good introduction to Next.JS. The [Official NextJS Learning site](https://nextjs.org/learn/foundations/about-nextjs) is also very useful and provides a good overview of the processes discussed on this page.
 
 [Real-World Next.JS (book)](https://learning.oreilly.com/library/view/real-world-next-js/9781801073493/) looks recent and might be interesting.
+
+### Remix
+
+[Remix](https://remix.run) is a full-stack framework. The developers for this project are also heavily involved in React Router and there is a lot of crossover between these projects.
 
 ## Developing Server APIs
 
