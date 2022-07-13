@@ -4,7 +4,7 @@ Also consulted various guides for "creating react apps without Create React App"
 
 ## JavaScript
 
-[JavaScript: The Definitive Guide](https://learning.oreilly.com/library/view/javascript-the-definitive/9781491952016/) is an excellent and comprehensive book covering all things Javascript. I am currently working through it to help me put together the JS cheat-sheet in this repo.
+[JavaScript: The Definitive Guide](https://learning.oreilly.com/library/view/javascript-the-definitive/9781491952016/) is an excellent and comprehensive book covering all things Javascript. I am currently working through it to help me put together the JS cheat-sheets in this repo.
 
 ## NodeJS
 
