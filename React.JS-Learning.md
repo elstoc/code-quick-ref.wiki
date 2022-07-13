@@ -56,7 +56,7 @@ CRA uses [`webpack-dev-server`](https://github.com/webpack/webpack-dev-server) t
 
 ## Linters
 
-Linting is the automated checking of your source code for programmatic and stylistic errors. This is done by using a lint tool (otherwise known as linter). JavaScript code is commonly linted using [`ESLint`](https://eslint.org), which also provides plugins for most IDEs (such as VSCode).
+Linting is the automated checking of your source code for programmatic and stylistic errors. This is done by using a lint tool (otherwise known as linter). JavaScript code is commonly linted using [`ESLint`](https://eslint.org), which also provides plugins for most IDEs (such as VSCode). [JSHint](https://jshint.com) is an alternative (it's a fork of ESLint).
 
 ## Testing
 
