@@ -98,7 +98,7 @@ If you build your own pure, reusable library of components, you can manage them 
 
 [Next.JS](https://nextjs.org) is a React framework that blurs the lines between the server and the client and allows pages to be partially or fully rendered on the server. Like CRA, it bundles together many of the utilities discussed on this page (transpilation, bundling, dev server, code splitting) and therefore constitues a more "complete" development environment.
 
-[React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning provides a good introduction to Next.JS.
+[React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning provides a good introduction to Next.JS. The [Official NextJS Learning site](https://nextjs.org/learn/foundations/about-nextjs) is also very useful and provides a good overview of the processes discussed on this page.
 
 ## Developing Server APIs
 
