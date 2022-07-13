@@ -56,4 +56,4 @@ Also maybe worth learning about Functional Programming and creating pure functio
 
 ## Global State Management
 
-Most React projects make use of global state in some form or another. [React global context]() can be used for this, but has some limitations, so state management packages like [`redux`](https://redux.js.org) or [`recoil`](https://recoiljs.org).
+Most React projects make use of global state in some form or another. [React context](https://reactjs.org/docs/context.html) can be used for this, but has some limitations, so state management packages like [`redux`](https://redux.js.org) or [`recoil`](https://recoiljs.org).
