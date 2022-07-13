@@ -18,18 +18,21 @@ The Beta version of the official [Learn React](https://beta.reactjs.org/learn) s
 
 ## Compilation / Transpilation
 
-- [`babel`](https://babeljs.io) is a transpiler that is mainly used to convert [ECMAScript 2015+](https://en.wikipedia.org/wiki/ECMAScript#6th_Edition_%E2%80%93_ECMAScript_2015) (ES6+) code into a backwards compatible version of JavaScript that can be run by older JavaScript engines. For React applications it also converts JSX code into JavaScript and can also inject polyfills to support features that are entirely missing from JS environments.
+[`babel`](https://babeljs.io) is a transpiler that is mainly used to convert [ECMAScript 2015+](https://en.wikipedia.org/wiki/ECMAScript#6th_Edition_%E2%80%93_ECMAScript_2015) (ES6+) code into a backwards compatible version of JavaScript that can be run by older JavaScript engines. For React applications it also converts JSX code into JavaScript and can also inject polyfills to support features that are entirely missing from JS environments.
+
+Also, see the section below for more information.
 
 ## Build Tools / Bundlers
 
-- [`webpack`](https://webpack.js.org/concepts/plugins/) is used by CRA but others, such as [`parcel`](https://parceljs.org), can also be used.
+[`webpack`](https://webpack.js.org/concepts/plugins/) is used by CRA and is very widely used, but requires configuration and plugins for use with React. Other bundlers attempt to reduce this configuration overhead -- for example, [`parcel`](https://parceljs.org) bills itself as fast and "configuration-free", and also incorporates a transpiler. Alternatively, tools like [`grunt`](https://gruntjs.com) and [`gulp`](https://gulpjs.com) also allow you to automate build workflow.
 
 ## Running a Development Environment
 
 This is quite tightly coupled with your choice of Build Tool, as the build tools often include dev servers and their own methods of performing hot reloading/refreshing (to allow the development version of the site to update whenever the code changes, while retaining state).
 
-- CRA uses [`webpack-dev-server`](https://github.com/webpack/webpack-dev-server) to run its development server and appears to use [`react-refresh-webpack-plugin`](https://github.com/pmmmwh/react-refresh-webpack-plugin) to perform "hot reloading".
-- `parcel` has [its own development server](https://parceljs.org/features/development/) with similar features.
+CRA uses [`webpack-dev-server`](https://github.com/webpack/webpack-dev-server) to run its development server and appears to use [`react-refresh-webpack-plugin`](https://github.com/pmmmwh/react-refresh-webpack-plugin) to perform "hot reloading".
+
+`parcel` has [its own development server](https://parceljs.org/features/development/) with similar features.
 
 ## Linters
 
@@ -53,9 +56,11 @@ Also maybe worth learning about Functional Programming and creating pure functio
 
 ## Interacting with APIs
 
-- [`axios`](https://axios-http.com/docs/intro) is a promise-based http client that is often used to communicate with REST services
-- [`react-query`](https://tanstack.com/query/v4/?from=reactQueryV3&original=https://react-query-v3.tanstack.com/) is "the missing data-fetching library for React, but in more technical terms, it makes fetching, caching, synchronizing and updating server state in your React applications a breeze".
-- For graphql APIs, [`graphql-request`](https://github.com/prisma-labs/graphql-request) can be easily integrated with react-query.
+[`axios`](https://axios-http.com/docs/intro) is a promise-based http client that is often used to communicate with REST services
+
+[`react-query`](https://tanstack.com/query/v4/?from=reactQueryV3&original=https://react-query-v3.tanstack.com/) is "the missing data-fetching library for React, but in more technical terms, it makes fetching, caching, synchronizing and updating server state in your React applications a breeze".
+
+For graphql APIs, [`graphql-request`](https://github.com/prisma-labs/graphql-request) can be easily integrated with react-query.
 
 ### Mocking APIs
 
