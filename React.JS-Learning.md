@@ -26,7 +26,7 @@ As time goes on many of these steps become less and less necessary (due to incre
 
 CRA uses [`webpack`](https://webpack.js.org/concepts/plugins/), which is very popular, but requires configuration and plugins for use with React. Other bundlers attempt to reduce this configuration overhead -- for example, [`parcel`](https://parceljs.org) bills itself as fast and "configuration-free" (and also incorporates a transpiler). Alternatively, tools like [`grunt`](https://gruntjs.com) and [`gulp`](https://gulpjs.com) also allow you to automate build workflow.
 
-There appear to be a lot of new players in this area (such as [esbuild](https://esbuild.github.io), [snowpack](https://www.snowpack.dev), [vite](https://vitejs.dev), [wmr](https://wmr.dev/docs/)), all with slightly different build approaches -- see [this post](https://css-tricks.com/comparing-the-new-generation-of-build-tools/) for a nice comparison.
+There appear to be a lot of new players in this area (such as [esbuild](https://esbuild.github.io), [snowpack](https://www.snowpack.dev), [vite](https://vitejs.dev), [wmr](https://wmr.dev/docs/)), all with slightly different approaches -- see [this post](https://css-tricks.com/comparing-the-new-generation-of-build-tools/) for a nice comparison.
 
 ## Running a Development Environment
 
