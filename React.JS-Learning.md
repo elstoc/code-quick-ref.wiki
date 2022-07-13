@@ -60,7 +60,7 @@ Also maybe worth learning about Functional Programming and creating pure functio
 
 [`axios`](https://axios-http.com/docs/intro) is a promise-based http client that is often used to communicate with REST services
 
-[`react-query`](https://tanstack.com/query/v4/?from=reactQueryV3&original=https://react-query-v3.tanstack.com/) is "the missing data-fetching library for React, but in more technical terms, it makes fetching, caching, synchronizing and updating server state in your React applications a breeze".
+[`react-query`](https://tanstack.com/query/v4/?from=reactQueryV3&original=https://react-query-v3.tanstack.com/) is "the missing data-fetching library for React". It appears to stick more closely to React's declarative style and makes fetching, caching, synchronizing and updating server state much simpler. It probably replaces some of the use-cases for global state management because it provides a global "query context", to which you provide uniquely named queries, where a mutation query in one component can invalidate a fetch query used by another.
 
 For graphql APIs, [`graphql-request`](https://github.com/prisma-labs/graphql-request) can be easily integrated with react-query.
 
