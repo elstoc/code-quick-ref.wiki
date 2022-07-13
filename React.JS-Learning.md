@@ -28,6 +28,8 @@ The presenter of this course has written a book, an early preview of which is al
 
 The Beta version of the official [Learn React](https://beta.reactjs.org/learn) site gives a great summary, as does [this cheat sheet](https://www.freecodecamp.org/news/the-react-cheatsheet/) -- some of which I might precis in this repo.
 
+[React Cookbook](https://learning.oreilly.com/library/view/react-cookbook/9781492085836/) looks interesting too.
+
 ## Routing
 
 React Router is well covered in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning. There is some interesting stuff coming up in the next version of React Router -- see [here](https://remix.run/blog/remixing-react-router).
