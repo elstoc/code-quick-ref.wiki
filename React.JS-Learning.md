@@ -100,6 +100,8 @@ If you build your own pure, reusable library of components, you can manage them 
 
 [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning provides a good introduction to Next.JS. The [Official NextJS Learning site](https://nextjs.org/learn/foundations/about-nextjs) is also very useful and provides a good overview of the processes discussed on this page.
 
+[Real-World Next.JS (book)](https://learning.oreilly.com/library/view/real-world-next-js/9781801073493/) looks recent and might be interesting.
+
 ## Developing Server APIs
 
 I'm currently working through [GraphQL in Action](https://learning.oreilly.com/library/view/graphql-in-action/9781617295683/) from O'Reilly Learning and working on my own database/API using [MongoDB](https://www.mongodb.com/languages/mongodb-with-nodejs) and [Apollo Server Express](https://www.apollographql.com/docs/apollo-server/integrations/middleware/#apollo-server-express). 
