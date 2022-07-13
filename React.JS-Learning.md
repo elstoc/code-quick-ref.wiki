@@ -73,3 +73,7 @@ Most React projects make use of global state in some form or another. [React con
 ## Building Component Libraries
 
 If you build your own pure, reusable library of components, you can manage them with Component Library tools such as [`storybook`](https://storybook.js.org) and [`ladle`](https://ladle.dev).
+
+## Developing APIs
+
+I'm currently working through [GraphQL in Action](https://learning.oreilly.com/library/view/graphql-in-action/9781617295683/) from O'Reilly Learning and working on my own database/API using [MongoDB](https://www.mongodb.com/languages/mongodb-with-nodejs) and [Apollo Server Express](https://www.apollographql.com/docs/apollo-server/integrations/middleware/#apollo-server-express). 
