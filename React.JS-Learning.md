@@ -70,9 +70,7 @@ The following will also be necessary for full DOM/user-interaction testing: [`@t
 
 _Cypress is another testing library I've seen mentioned, specifically targeting end-to-end testing. Is it worth looking at this?_
 
-### Test Driven Development
-
-[Test-Driven Development for JavaScript](https://learning.oreilly.com/videos/test-driven-development-for/9780137864591/) course is available on O'Reilly Learning and is an ok introduction to testing with jest.
+[Test-Driven Development for JavaScript](https://learning.oreilly.com/videos/test-driven-development-for/9780137864591/) course is available on O'Reilly Learning and provides a good introduction to most of these topics.
 
 Also maybe worth learning about Functional Programming and creating pure functions for easier testing.
 
