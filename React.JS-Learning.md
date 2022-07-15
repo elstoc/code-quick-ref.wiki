@@ -76,8 +76,6 @@ It's also worth looking into `Cypress` which specifically targets end-to-end tes
 
 Also maybe worth learning about Functional Programming and creating pure functions for easier testing.
 
-You can also use _intercepts_ to mock APIs -- intercepts allow you to use your production API but intercept any http requests it makes and return test data instead of calling the actual API.
-
 ## Interacting with APIs
 
 [`axios`](https://axios-http.com/docs/intro) is a promise-based http client that is often used to communicate with REST services
@@ -89,6 +87,8 @@ For graphql APIs, [`graphql-request`](https://github.com/prisma-labs/graphql-req
 ### Mocking APIs
 
 If you need to test your UI independently from your API (either for automated testing purposes or because your API isn't ready yet) consider creating a mocked version of your API calls that you can place into a React context. You can then wrap your tests in the mock API context for more predictable results (and so that you don't accidentally modify actual testing databases on the server). When you are ready to use the actual API, all you need to do is wrap the app in your "real" API context and you're done.
+
+You can also use _intercepts_ to mock APIs -- intercepts allow you to use your production API but intercept any http requests it makes and return test data instead of calling the actual API.
 
 ## Global State Management
 
