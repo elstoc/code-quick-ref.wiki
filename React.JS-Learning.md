@@ -72,7 +72,7 @@ The following will also be necessary for full DOM/user-interaction testing: [`@t
 
 It's also worth looking into `Cypress` which specifically targets end-to-end testing.
 
-[Test-Driven Development for JavaScript](https://learning.oreilly.com/videos/test-driven-development-for/9780137864591/) course is available on O'Reilly Learning and provides a good introduction to most of these topics.
+[Test-Driven Development for JavaScript](https://learning.oreilly.com/videos/test-driven-development-for/9780137864591/) course is available on O'Reilly Learning and provides a good introduction to most of these topics. For React, it covers Enzyme in more detail than RTL. Enzyme concentrates more on "white box testing" (testing the internal structure of your application) than RTL, which is more closely tied to the user experience.
 
 Also maybe worth learning about Functional Programming and creating pure functions for easier testing.
 
