@@ -12,7 +12,7 @@ As well as exhaustive coverage of the JavaScript language and standard library, 
 
 ## TypeScript
 
-TypeScript is a strict syntactical superset of JavaScript and adds optional static typing to the language. [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning, gives a good, albeit brief, overview of TypeScript.
+TypeScript is a strict syntactical superset of JavaScript and adds optional static typing to the language. [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning, gives a good, albeit brief, overview of TypeScript. The presenter of this course has also produced another ([Understanding TypeScript](https://learning.oreilly.com/videos/understanding-typescript/9781789951905/)) that covers TypeScript in detail -- I haven't watched it but it seems highly rated. 
 
 ## NodeJS
 
