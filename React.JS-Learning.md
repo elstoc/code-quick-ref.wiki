@@ -54,9 +54,11 @@ CRA uses [`webpack-dev-server`](https://github.com/webpack/webpack-dev-server) t
 
 ## Code Splitting and Lazy Loading
 
-## Linters
+## Linters and Auto-Formatters
 
 Linting is the automated checking of your source code for programmatic and stylistic errors. This is done by using a lint tool (otherwise known as linter). JavaScript code is commonly linted using [`ESLint`](https://eslint.org), which also provides plugins for most IDEs (such as VSCode). [JSHint](https://jshint.com) is an alternative.
+
+You can use code auto-formatting tools such as [`prettier`](https://prettier.io) in your IDE. These tools remove the need for the style-checking provided by linters (because they automatically rewrite your code to a common style).
 
 ## Testing
 
@@ -68,11 +70,13 @@ The following will also be necessary for full DOM/user-interaction testing: [`@t
 
 [This course](https://learning.oreilly.com/library/view/simplify-testing-with/9781800564459/) might be worth a look.
 
-_Cypress is another testing library I've seen mentioned, specifically targeting end-to-end testing. Is it worth looking at this?_
+It's also worth looking into `Cypress` which specifically targets end-to-end testing.
 
 [Test-Driven Development for JavaScript](https://learning.oreilly.com/videos/test-driven-development-for/9780137864591/) course is available on O'Reilly Learning and provides a good introduction to most of these topics.
 
 Also maybe worth learning about Functional Programming and creating pure functions for easier testing.
+
+You can also use _intercepts_ to mock APIs -- intercepts allow you to use your production API but intercept any http requests it makes and return test data instead of calling the actual API.
 
 ## Interacting with APIs
 
@@ -88,7 +92,7 @@ If you need to test your UI independently from your API (either for automated te
 
 ## Global State Management
 
-Most React projects make use of global state in some form or another. [React context](https://reactjs.org/docs/context.html) can be used for this, but has some limitations, so state management packages like [`redux`](https://redux.js.org) or [`recoil`](https://recoiljs.org). Summaries of React Context and Redux are provided in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning.
+Most React projects make use of global state in some form or another. [React context](https://reactjs.org/docs/context.html) can be used for this, but has some limitations and is not really recommended for large projects. State management packages like [`redux`](https://redux.js.org) or [`recoil`](https://recoiljs.org) are commonly used for managing complex global states. Summaries of React Context and Redux are provided in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning.
 
 ## Building Component Libraries
 
