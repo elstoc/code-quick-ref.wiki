@@ -62,19 +62,17 @@ You can use code auto-formatting tools such as [`prettier`](https://prettier.io)
 
 ## Testing
 
-Use [`jest`](https://jestjs.io) alongside the [React Testing Library (`@testing-library/react`)](https://testing-library.com/docs/react-testing-library/intro/). Older projects might use [Enzyme](https://enzymejs.github.io/enzyme/) but RTL is considered the more modern way to do things and it aims to persuade you to test in a more user-oriented way (rather than testing component internals like state/props).
+The primary testing tool for JavaScript code is [`jest`](https://jestjs.io) and a number of extra packages are available to allow you to examine the DOM and render React applications. You should be aware of the following packages:
 
-For testing hooks, you can use the [React Hooks Testing Library (`@testing-library/react-hooks`)](https://react-hooks-testing-library.com).
+- Some older projects might use [Enzyme](https://enzymejs.github.io/enzyme/), which was created by Airbnb and is primarily used for unit testing the low-level details of your code. It allows you to shallow-render React components and examine their state/props, and select DOM elements in very precise and technical ways.
+- [`Testing Library`](https://testing-library.com) approaches things differently, by recognising that you will often change the low-level implementation details of your code without actually impacting the end-user experience. Testing Library therefore operates on the principle that "The more your tests resemble the way your software is used, the more confidence they can give you". Gone is the ability to examine the internal details of your React code, and even to select elements by ID and class. Instead, you are expected to select things by "role" and "text" so that you are reflecting the actual user experience in your tests. Additional packages are provided for custom DOM matching ([`@testing-library/jest-dom`](https://testing-library.com/docs/ecosystem-jest-dom)), simulating user events ([`@testing-library/user-event`](https://testing-library.com/docs/user-event/intro)), rendering React components (React Testing Library `@testing-library/react`)](https://testing-library.com/docs/react-testing-library/intro/)) and testing React Hooks ([React Hooks Testing Library (`@testing-library/react-hooks`)](https://react-hooks-testing-library.com)).
+- [`cypress`](https://www.cypress.io) is a comprehensive testing library particularly geared towards end-to-end testing. As such it may be used both by developers and test engineers.
 
-The following will also be necessary for full DOM/user-interaction testing: [`@testing-library/jest-dom`](https://testing-library.com/docs/ecosystem-jest-dom), [`@testing-library/user-event`](https://testing-library.com/docs/user-event/intro) (see [here](https://www.npmjs.com/org/testing-library) for a full list of the testing-library packages).
+For most modern projects you should focus primarily on learning Jest and Testing Library, then look at cypress, and only consider Enzyme if you're working on a project that already uses it. Anything you can learn about Test Driven Development (Red, Green, Refactor) and Functional Programming will also prove useful, since learning to produce code in independently-testable units is a skill in itself.
+
+The [Test-Driven Development for JavaScript](https://learning.oreilly.com/videos/test-driven-development-for/9780137864591/) course is available on O'Reilly Learning and provides a good introduction to most of these topics. For React, it covers Enzyme in more detail than Testing Library but a lot of the general content on Jest will still be useful.
 
 [This course](https://learning.oreilly.com/library/view/simplify-testing-with/9781800564459/) might be worth a look.
-
-It's also worth looking into `Cypress` which specifically targets end-to-end testing.
-
-[Test-Driven Development for JavaScript](https://learning.oreilly.com/videos/test-driven-development-for/9780137864591/) course is available on O'Reilly Learning and provides a good introduction to most of these topics. For React, it covers Enzyme in more detail than RTL. Enzyme concentrates more on "white box testing" (testing the internal structure of your application) than RTL, which is more closely tied to the user experience.
-
-Also maybe worth learning about Functional Programming and creating pure functions for easier testing.
 
 ## Interacting with APIs
 
