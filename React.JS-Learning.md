@@ -84,9 +84,9 @@ For graphql APIs, [`graphql-request`](https://github.com/prisma-labs/graphql-req
 
 ### Mocking APIs
 
-If you need to test your UI independently from your API (either for automated testing purposes or because your API isn't ready yet) consider creating a mocked version of your API calls that you can place into a React context. You can then wrap your tests in the mock API context for more predictable results (and so that you don't accidentally modify actual testing databases on the server). When you are ready to use the actual API, all you need to do is wrap the app in your "real" API context and you're done.
+Testing your UI independently of your API calls is a common requirement, for example, where you want to run automated tests without relying on the status of your API server, or even where the API has not yet been built. There are two main approaches to this -- you can either choose to _intercept_ your API calls (i.e. the UI makes a genuine API request which is subsequently redirected to another URL or function that returns test data), or replace the client-side request functionality with something that doesn't even attempt an API call (but instead simulates it by directly returning test data to the UI).
 
-You can also use _intercepts_ to mock APIs -- intercepts allow you to use your production API but intercept any http requests it makes and return test data instead of calling the actual API.
+One approach (which can be used both for manual and automatic testing) is to produced mocked versions of all of your API calls that you can place into a React context. You can then wrap your tests in the mock API context; When you are ready to use the actual API, all you need to do is wrap the app in your "real" API context and you're done. Alternatively you can mock individual function calls (axios.get, for example) on a per-test basis.
 
 ## Global State Management
 
