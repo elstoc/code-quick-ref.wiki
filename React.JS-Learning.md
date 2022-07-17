@@ -1,28 +1,34 @@
-This is a sprawling random list of things to learn about building web apps with Javascript and React. A lot of the packages referenced here were found by running [`create-react-app`](https://create-react-app.dev) (CRA) and then [ejecting it](https://create-react-app.dev/docs/available-scripts#npm-run-eject), reviewing the resulting `package.json` file, and discarding the things that seemed unnecessary.
+This is a list of things you might need/want to learn about building front-end web applications using Javascript and React. A lot of the packages referenced here were found by running [`create-react-app`](https://create-react-app.dev) (CRA) and then [ejecting it](https://create-react-app.dev/docs/available-scripts#npm-run-eject), reviewing the resulting `package.json` file, and discarding the things that seemed unnecessary.
 
-Also consulted various guides for "creating react apps without Create React App", such as [this one](https://blog.bitsrc.io/create-react-app-without-create-react-app-b0a5806a92).
+I also consulted various guides for "creating react apps without Create React App", such as [this one](https://blog.bitsrc.io/create-react-app-without-create-react-app-b0a5806a92) and spent many hours scouring the web for the latest trends!
 
-Please note that while there are online courses covering many of these subjects, many of them become out-of-date very quickly -- often the home websites of the tools/libraries themselves provide the best and most up-to-date learning resources. What most people need is some sort of ordered list of things to learn. Since BJSS provides free O'Reilly access on request a lot of the resources I reference here are from O'Reilly Learning.
+Please note that while there are online courses covering all of these subjects, many of them become out-of-date very quickly -- often the home websites of the tools/libraries themselves provide the best and most up-to-date learning resources. What most people need is some sort of ordered list of things to learn, so that is what I have attempted to present here. Since BJSS provides free O'Reilly access on request a lot of the resources I reference here are from O'Reilly Learning.
 
 ## JavaScript
 
-[JavaScript: The Definitive Guide](https://learning.oreilly.com/library/view/javascript-the-definitive/9781491952016/) is an excellent and comprehensive book covering all things Javascript. I am currently working through it to help me put together the JS cheat-sheets in this repo.
+[JavaScript: The Definitive Guide](https://learning.oreilly.com/library/view/javascript-the-definitive/9781491952016/) is an excellent and comprehensive book covering all things Javascript. I am currently working through it to help me put together the JS cheat-sheets in this repo. As well as exhaustive coverage of the JavaScript language and standard library, it also provides good summaries of some of the other subjects covered here, such as JavaScript in web browsers, NodeJS, and various tools and extensions (Linting, Unit Testing, Package Management, Code Bundling and Transpilation, JSX).
 
-As well as exhaustive coverage of the JavaScript language and standard library, it also provides good summaries of some of the other subjects covered here, such as JavaScript in web browsers, NodeJS, and various tools and extensions (Linting, Unit Testing, Package Management, Code Bundling and Transpilation, JSX).
+If you haven't used JavaScript in a while, there are a few more modern features that you will almost certainly need to be aware of while learning React:
+
+- Arrow function syntax
+- Array decomposition and Object decomposition
+- The spread and rest operators
 
 ## TypeScript
 
-TypeScript is a strict syntactical superset of JavaScript and adds optional static typing to the language. [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning, gives a good, albeit brief, overview of TypeScript. The presenter of this course has also produced another ([Understanding TypeScript](https://learning.oreilly.com/videos/understanding-typescript/9781789951905/)) that covers TypeScript in detail -- I haven't watched it but it seems highly rated. 
+TypeScript is a strict syntactical superset of JavaScript and adds optional static typing to the language. [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning, gives a good, albeit brief, overview of TypeScript. The presenter of this course has also produced another ([Understanding TypeScript](https://learning.oreilly.com/videos/understanding-typescript/9781789951905/)) that covers TypeScript in detail -- I haven't watched it but it seems highly rated. I would recommend sticking to the basic overview for now and getting deeper into it if you need to later on.
 
 ## NodeJS
 
-And `npm`, `npx`, `nvm`.
+[`nodeJS`](https://nodejs.org/en/) is a back-end JavaScript runtime environment. While it was originally built for server-side scripts (so that developers could code an entire web stack without ever leaving JavaScript), its package manager ([`npm`](https://nodejs.org/en/knowledge/getting-started/npm/what-is-npm/)) is also commonly used to manage client-side web applications, in conjunction with build tools like webpack (see below). You will need to be familiar with how to use `npm` and its companion tools [`npx`](https://nodejs.dev/learn/the-npx-nodejs-package-runner) (used to run package versions in the current path) and [`nvm`](https://github.com/nvm-sh/nvm) (used to quickly install and use different versions of node via the command line).
+
+Most courses/books on React cover node and npm in sufficient detail for React development but if you'd like to learn more, the official [Learn NodeJs](https://nodejs.dev/learn) site provides a useful starting point.
 
 ## React
 
-[React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning is a massive course and covers many of the key features of modern React development (including a basic JavaScript refresher section) with tasters of lots of related topics including testing and React frameworks. Examples of some other subjects covered in this course are: Redux, Next.JS, Http Requests, CSS animations, React Testing, TypeScript. Most of these are just "tasters" to get you thinking about other approaches to problems.
+This is obviously the bit you will need to concentrate on, but you should be aware that in React 16.8 there was a bit of a paradigm-shift. In older versions of React, components were composed using a class-based syntax. React 16.8 essentially abandoned this approach in favour of function-based components. While you should be aware of class-based components (some projects still use them), you are advised to learn the more modern function-based techniques. 
 
-The presenter of this course has written a book, an early preview of which is also [available on O'Reilly Learning](https://learning.oreilly.com/library/view/react-js-key/9781803234502/).
+[React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning is a massive course and covers many of the key features of modern React development (including a basic JavaScript refresher section) with brief tasters of lots of other related topics. Examples of some other subjects covered in this course are: React Frameworks, Redux, Next.JS, Http Requests, CSS animations, React Testing, TypeScript. The presenter of this course has written a book, an early preview of which is also [available on O'Reilly Learning](https://learning.oreilly.com/library/view/react-js-key/9781803234502/).
 
 The Beta version of the official [Learn React](https://beta.reactjs.org/learn) site gives a great summary, as does [this cheat sheet](https://www.freecodecamp.org/news/the-react-cheatsheet/) -- some of which I might precis in this repo.
 
@@ -30,7 +36,7 @@ The Beta version of the official [Learn React](https://beta.reactjs.org/learn) s
 
 ## Routing
 
-React Router is well covered in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning. There is some interesting stuff coming up in the next version of React Router -- see [here](https://remix.run/blog/remixing-react-router).
+React Router is well covered in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning. There is some interesting stuff coming up in the next version of React Router -- see [here](https://remix.run/blog/remixing-react-router) for details.
 
 ## Compilation / Transpilation
 
