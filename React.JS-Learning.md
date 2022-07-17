@@ -11,7 +11,7 @@ Please note that while there are online courses covering all of these subjects, 
 If you haven't used JavaScript in a while, there are a few more modern features that you will almost certainly need to be aware of while learning React:
 
 - Arrow function syntax
-- Array decomposition and Object decomposition
+- Array and Object decomposition
 - The spread and rest operators
 
 ## TypeScript
