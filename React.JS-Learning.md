@@ -20,9 +20,9 @@ TypeScript is a strict syntactical superset of JavaScript and adds optional stat
 
 ## NodeJS
 
-[`nodeJS`](https://nodejs.org/en/) is a back-end JavaScript runtime environment. While it was originally built for server-side scripts (so that developers could code an entire web stack without ever leaving JavaScript), its package manager ([`npm`](https://nodejs.org/en/knowledge/getting-started/npm/what-is-npm/)) is also commonly used to manage client-side web applications, in conjunction with build tools like webpack (see below). You will need to be familiar with how to use `npm` and its companion tools [`npx`](https://nodejs.dev/learn/the-npx-nodejs-package-runner) (used to run package versions in the current path) and [`nvm`](https://github.com/nvm-sh/nvm) (used to quickly install and use different versions of node via the command line).
+[`nodeJS`](https://nodejs.org/en/) is a back-end JavaScript runtime environment. While it was originally built for server-side scripts (so that developers could code an entire web stack without ever leaving JavaScript), its package manager ([`npm`](https://nodejs.org/en/knowledge/getting-started/npm/what-is-npm/)) is also commonly used to manage client-side web applications, in conjunction with build tools like webpack (see below). You will need to be familiar with how to use `npm` and its companion tools [`npx`](https://nodejs.dev/learn/the-npx-nodejs-package-runner) (to execute package commands from node modules within the current project path) and [`nvm`](https://github.com/nvm-sh/nvm) (to quickly install and use different versions of node via the command line).
 
-Most courses/books on React cover node and npm in sufficient detail for React development but if you'd like to learn more, the official [Learn NodeJs](https://nodejs.dev/learn) site provides a useful starting point.
+Most courses/books on React cover node and npm in sufficient detail for React development but if you'd like to learn more, the official [Learn NodeJS](https://nodejs.dev/learn) site provides a useful starting point.
 
 ## React
 
