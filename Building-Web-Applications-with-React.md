@@ -110,7 +110,11 @@ One approach (which can be used both for manual and automatic testing) is to pro
 
 ## Global State Management
 
-Most React projects make use of global state in some form or another. [React context](https://reactjs.org/docs/context.html) can be used for this, but has some limitations and is not really recommended for large projects. State management packages like [`redux`](https://redux.js.org) or [`recoil`](https://recoiljs.org) are commonly used for managing complex global states. Summaries of React Context and Redux are provided in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning.
+As your React app grows in complexity, you will often find yourself "lifting" state up into higher level components and then passing that state data down through a number of lower-level components to where it is required. This can lead to complex chains of data passing (known as "prop drilling") where intermediate components have to handle data that they do not use, just to pass it to lower level components. In order to avoid this, a number of global state management libraries have been developed, allowing you to manage your state in a single "store", to which individual components can subscribe.
+
+[React context](https://reactjs.org/docs/context.html) can be used for this, but is not recommended for complex states that change frequently. It might perhaps be useful for storing login or theme data but not for anything more complicated.
+
+State management packages like [`redux`](https://redux.js.org) or [`recoil`](https://recoiljs.org) are commonly used for managing complex global states. Summaries of React Context and Redux are provided in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning.
 
 ## Building Component Libraries
 
