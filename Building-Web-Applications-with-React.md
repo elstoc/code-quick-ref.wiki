@@ -37,11 +37,11 @@ Now we come to the main event.
 
 The Beta version of the official [Learn React](https://beta.reactjs.org/learn) site gives a great summary, as does [this cheat sheet](https://www.freecodecamp.org/news/the-react-cheatsheet/) -- some of which I might precis in this repo. [React Cookbook](https://learning.oreilly.com/library/view/react-cookbook/9781492085836/) looks interesting too.
 
-_Note: In older versions of React, components were composed using a class-based syntax and lifecycle methods (to manage component updates). React 16.8 essentially abandoned this approach in favour of function-based components. While you should be aware of class-based components (some projects still use them), you are advised to learn the more modern function-based techniques. It's you are advised to review older courses before you start, to ensure that they cover the modern syntax._
+_Note: In older versions of React, components were composed using a class-based syntax and lifecycle methods (to manage component updates). React 16.8 essentially abandoned this approach in favour of function-based components. While you should be aware of class-based components (some projects still use them), you are advised to learn the more modern function-based techniques. You should review the content of older courses before you start, to ensure that they cover the modern syntax._
 
 ## Routing
 
-React Router is well covered in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning. There is some interesting stuff coming up in the next version of React Router -- see [here](https://remix.run/blog/remixing-react-router) for details.
+By default React apps are Single Page Applications (SPAs). This means that as you navigate around your application, the URL does not change. Routers allows you to turn your app into a Multi Page Application (MPA) by using the URL to indicate/control what part of the application's UI is shown to the user. A router also allows the user to bookmark pages and navigate around your site using their browser's history. Most React applications use [React Router](https://reactrouter.com) for this purpose. Its functionality is well covered in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning. There is some interesting stuff coming up in [the next version of React Router](https://remix.run/blog/remixing-react-router).
 
 ## Compilation / Transpilation
 
