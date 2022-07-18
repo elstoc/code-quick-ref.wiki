@@ -45,9 +45,9 @@ By default React apps are Single Page Applications (SPAs). This means that as yo
 
 ## Compilation / Transpilation
 
-[`babel`](https://babeljs.io) is a transpiler that is mainly used to convert [ECMAScript 2015+](https://en.wikipedia.org/wiki/ECMAScript#6th_Edition_%E2%80%93_ECMAScript_2015) (ES6+) code into a backwards compatible version of JavaScript that can be run by older JavaScript engines. For React applications it also converts JSX code into JavaScript and can also inject polyfills to support features that are entirely missing from JS environments.
+Most React applications use JavaScript features that aren't necessarily supported by all browsers (particularly if you need to support Internet Explorer). In addition, React relies on JSX, which must be translated into pure JavaScript before being used by your browser. Transpilers perform this translation step, and the most commonly-used is [`babel`](https://babeljs.io).
 
-As time goes on many of these steps become less and less necessary (due to increased browser support) and a lot of the modern build tools (see below) now include JSX transpilation out-of-the-box.
+As time goes on, more and more browsers support modern JavaScript syntax and fewer older browsers need to be supported. As such, `babel` doesn't need to do as much of the heavy lifting any more and many modern build tools (see below) now include JSX transpilation out-of-the-box.
 
 ## Build Tools / Bundlers
 
