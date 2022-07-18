@@ -140,7 +140,7 @@ React is one tool among many that are needed to produce a fully-formed web appli
 
 As your User Interfaces become more complex, you will start repeating yourself -- developing a component for one project and then a slightly tweaked version of the same thing for another project. Component-Driven design encourages you to make your components as reusable as possible so that over time you can build up a library of custom components that you can easily incorporate into new projects and extend their complexity as new use cases emerge. [This website](https://www.componentdriven.org) provides a good overview of the concept and provides links to other material.
 
-Component Library tools (such as [`storybook`](https://storybook.js.org) and [`ladle`](https://ladle.dev)) can be used to manage your components, share them with other developers/designers, and easily integrate them into your projects.
+Component Library tools (such as [`storybook`](https://storybook.js.org) and [`ladle`](https://ladle.dev)) can be used to manage and test your components, share them with other developers/designers, and easily integrate them into your projects.
 
 ## Accessibility
 
