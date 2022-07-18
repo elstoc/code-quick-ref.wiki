@@ -103,28 +103,28 @@ At some point, nearly all React applications will need to synchronise their loca
 
 ### Mocking APIs
 
-You will often find yourself in the situation where you need to test your React UI without interacting directly with a server-side API. For example, you will might need to run automated tests without relying on the status of your API server, or have to build your UI site before the server API is even available.
+You will often find yourself needing to test your React UI without interacting directly with a server-side API. For example, you might need to run automated tests without relying on the status of your API server, or have to build your UI site before the server API is even available.
 There are two main approaches to this:
  - Your application makes genuine API requests (as it would in production) but these requests are _intercepted_ by another tool, which either redirects the request to a test server or directly returns test data to the calling function.
  - The client-side request functionality is replaced (for testing purposes) with a mock function that doesn't even attempt an API call, but instead simulates it by directly returning test data to the UI.
 
-One approach (which can be used both for manual and automatic testing) is to produced mocked versions of all of your API calls, place them into a React context, and then can wrap your test code in that context; When you are ready to use the actual API, all you need to do is swap out your "testing" context for your "production" context and you're done. Alternatively you can mock individual function calls (axios.get, for example) on a per-test basis.
+One approach (which can be used both for manual and automatic testing) is to produced mocked versions of all of your API calls, place them into a React context, and then can wrap your test code in that "testing" context; When you are ready to use the actual API, all you need to do is swap out your "testing" context for your "production" context and you're done. Alternatively you can mock individual function calls (axios.get, for example) on a per-test basis.
 
 ## Global State Management
 
-As your React app grows in complexity, you will often find yourself "lifting" state up into higher level components and then passing that state data down through a number of lower-level components to where it is required. This can lead to complex chains of data passing (known as "prop drilling") where intermediate components have to handle data that they do not use, just to pass it to lower level components. In order to avoid this, a number of global state management libraries have been developed, allowing you to manage your state in a single "store", to which individual components can subscribe.
+As your React app grows in complexity, you will often find yourself "lifting" state up into higher level components and then passing that state data down as props through a number of lower-level components to where it is required. This can lead to complex chains of data passing (known as "prop drilling") where intermediate components have to handle data that they do not use, just to pass it to lower level components. In order to avoid this, a number of global state management libraries have been developed, allowing you to manage your state in a single "store", to which individual components can subscribe.
 
-[React context](https://reactjs.org/docs/context.html) can be used for this, but is not recommended for complex states that change frequently. It might perhaps be useful for storing login or theme data but not for anything more complicated.
+[React context](https://reactjs.org/docs/context.html) can _technically_ be used for this, but for performance reasons it is not recommended for complex states that change frequently. It might perhaps be useful for storing login or theme data but not for anything more complicated than that.
 
 State management packages like [`redux`](https://redux.js.org) or [`recoil`](https://recoiljs.org) are commonly used for managing complex global states. Summaries of React Context and Redux are provided in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning.
 
 ## Frameworks
 
-React is one tool among many that are needed to produce a fully-formed web application, and it is designed to be fairly stand-alone and to allow you to mix-and-match with other tools. React frameworks, on the other hand, tend to combine many tools together to give you an "opinionated" but fully-formed development environment. They tend to give you ease-of-use at the expense of a more fixed way of working.
+React is one tool among many that are needed to produce a fully-formed web application, and it is designed to be fairly stand-alone and to allow you to mix-and-match with other tools. React frameworks, on the other hand, combine many tools to give you an "opinionated" but fully-formed development environment. Frameworks tend to give you ease-of-use at the expense of some flexibility.
 
 ### Next.JS
 
-[Next.JS](https://nextjs.org) is a React framework that blurs the lines between the server and the client and allows pages to be partially or fully rendered on the server. Like CRA, it bundles together many of the utilities discussed on this page (transpilation, bundling, dev server, code splitting) and therefore constitues a more "complete" development environment.
+[Next.JS](https://nextjs.org) (among other things) allows pages to be partially or fully rendered on the server. Like CRA, it bundles together many of the utilities discussed on this page (transpilation, bundling, dev server, code splitting) and therefore constitues a more "complete" development environment.
 
 [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning provides a good introduction to Next.JS. The [Official NextJS Learning site](https://nextjs.org/learn/foundations/about-nextjs) is also very useful and provides a good overview of the processes discussed on this page.
 
@@ -138,12 +138,12 @@ React is one tool among many that are needed to produce a fully-formed web appli
 
 As your User Interfaces become more complex, you will start repeating yourself -- developing a component for one project and then a slightly tweaked version of the same thing for another project. Component-Driven design encourages you to make your components as reusable as possible so that over time you can build up a library of custom components that you can easily incorporate into new projects and extend their complexity as new use cases emerge. [This website](https://www.componentdriven.org) provides a good overview of the concept and provides links to other material.
 
-Component Library tools (such as [`storybook`](https://storybook.js.org) and [`ladle`](https://ladle.dev)) can be used to manage your components, and share them with other developers/designers, and easily integrate them into your projects.
+Component Library tools (such as [`storybook`](https://storybook.js.org) and [`ladle`](https://ladle.dev)) can be used to manage your components, share them with other developers/designers, and easily integrate them into your projects.
 
 ## Accessibility
 
-As you build your websites, you will want to make them easily-accessible to as many users as possible. Over time, a number of standards have grown up to govern how this should be done, both with regards to how you should design your UI, and making your content suitable for screen-reader software. The [MDN docs](https://developer.mozilla.org/en-US/docs/Web/Accessibility) look like a good place to start.
+You should make your websites as easily-accessible to as many users as you can. Over time, a number of standards have grown up to govern how this should be done, both with regard to general UI design, and ensuring content is suitable for screen-reader software. The [MDN docs](https://developer.mozilla.org/en-US/docs/Web/Accessibility) look like a good place to start.
 
 ## Developing Server APIs
 
-You may need to also learn something about creating server APIs -- in order to round-out my knowledge of MERN stack (MongoDB, Express, React, Node) development, I'm currently working through [GraphQL in Action](https://learning.oreilly.com/library/view/graphql-in-action/9781617295683/) from O'Reilly Learning, and working on my own database/API using [MongoDB](https://www.mongodb.com/languages/mongodb-with-nodejs) and [Apollo Server Express](https://www.apollographql.com/docs/apollo-server/integrations/middleware/#apollo-server-express).
+At some point you may need to also learn something about creating server APIs. In order to round-out my knowledge of MERN stack (MongoDB, Express, React, Node) development, I'm currently working through [GraphQL in Action](https://learning.oreilly.com/library/view/graphql-in-action/9781617295683/) from O'Reilly Learning, and developing on my own database/API using [MongoDB](https://www.mongodb.com/languages/mongodb-with-nodejs) and [Apollo Server Express](https://www.apollographql.com/docs/apollo-server/integrations/middleware/#apollo-server-express).
