@@ -134,14 +134,16 @@ React is one tool among many that are needed to produce a fully-formed web appli
 
 [Remix](https://remix.run) is a full-stack framework. The developers for this project are also heavily involved in React Router and there is a lot of crossover between these projects.
 
-## Building Component Libraries
+## Component-Driven User Interfaces
 
-If you build your own pure, reusable library of components, you can manage them with Component Library tools such as [`storybook`](https://storybook.js.org) and [`ladle`](https://ladle.dev).
+As your User Interfaces become more complex, you will start repeating yourself -- developing a component for one project and then a slightly tweaked version of the same thing for another project. Component-Driven design encourages you to make your components as reusable as possible so that over time you can build up a library of custom components that you can easily incorporate into new projects and extend their complexity as new use cases emerge. [This website](https://www.componentdriven.org) provides a good overview of the concept and provides links to other material.
+
+Component Library tools (such as [`storybook`](https://storybook.js.org) and [`ladle`](https://ladle.dev)) can be used to manage your components, and share them with other developers/designers, and easily integrate them into your projects.
 
 ## Accessibility
 
-Screen reader technology, ARIA roles, and integration with Testing Library. The [MDN docs](https://developer.mozilla.org/en-US/docs/Web/Accessibility) look like a good place to start.
+As you build your websites, you will want to make them easily-accessible to as many users as possible. Over time, a number of standards have grown up to govern how this should be done, both with regards to how you should design your UI, and making your content suitable for screen-reader software. The [MDN docs](https://developer.mozilla.org/en-US/docs/Web/Accessibility) look like a good place to start.
 
 ## Developing Server APIs
 
-I'm currently working through [GraphQL in Action](https://learning.oreilly.com/library/view/graphql-in-action/9781617295683/) from O'Reilly Learning and working on my own database/API using [MongoDB](https://www.mongodb.com/languages/mongodb-with-nodejs) and [Apollo Server Express](https://www.apollographql.com/docs/apollo-server/integrations/middleware/#apollo-server-express).
+You may need to also learn something about creating server APIs -- in order to round-out my knowledge of MERN stack (MongoDB, Express, React, Node) development, I'm currently working through [GraphQL in Action](https://learning.oreilly.com/library/view/graphql-in-action/9781617295683/) from O'Reilly Learning, and working on my own database/API using [MongoDB](https://www.mongodb.com/languages/mongodb-with-nodejs) and [Apollo Server Express](https://www.apollographql.com/docs/apollo-server/integrations/middleware/#apollo-server-express).
