@@ -41,7 +41,7 @@ _Note: In older versions of React, components were composed using a class-based 
 
 ## Routing
 
-By default React apps are Single Page Applications (SPAs). This means that as you navigate around your application, the URL does not change. Routers allows you to turn your app into a Multi Page Application (MPA) by using the URL to indicate/control what part of the application's UI is shown to the user. A router also allows the user to bookmark pages and navigate around your site using their browser's history. Most React applications use [React Router](https://reactrouter.com) for this purpose. Its functionality is well covered in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning. There is some interesting stuff coming up in [the next version of React Router](https://remix.run/blog/remixing-react-router).
+By default React apps are Single Page Applications (SPAs). This means that as you navigate around your application, the URL does not change. Routers allow you to turn your app into a Multi Page Application (MPA) -- or at least make it _look like one_ -- by using the URL to indicate/control what part of the application's UI is shown to the user. A router also allows the user to bookmark pages and navigate around your site using their browser's history. Most React applications use [React Router](https://reactrouter.com) for this purpose. Its functionality is well covered in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning. There is some interesting stuff coming up in [the next version of React Router](https://remix.run/blog/remixing-react-router).
 
 ## Compilation / Transpilation
 
