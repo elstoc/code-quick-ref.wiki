@@ -6,7 +6,7 @@ Please note that while there are online courses covering all of these subjects, 
 
 ## HTML/CSS/SASS
 
-You will need a good working knowledge of HTML and CSS (you are doing web development after all). [W3Schools](https://www.w3schools.com) is a useful resource, and also covers many of the other topics mentioned here. Many websites also use the [SASS](https://sass-lang.com) CSS pre-processor (also covered briefly in the W3Schools website)..
+You will need a good working knowledge of HTML and CSS (you are doing web development after all). [W3Schools](https://www.w3schools.com) is a useful resource, and also covers many of the other topics mentioned here. Many websites also use the [SASS](https://sass-lang.com) CSS pre-processor (also covered in the [W3Schools website](https://www.w3schools.com/sass/default.php)).
 
 ## JavaScript
 
