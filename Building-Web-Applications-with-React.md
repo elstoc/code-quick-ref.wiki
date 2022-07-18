@@ -118,6 +118,8 @@ As your React app grows in complexity, you will often find yourself "lifting" st
 
 State management packages like [`redux`](https://redux.js.org) or [`recoil`](https://recoiljs.org) are commonly used for managing complex global states. Summaries of React Context and Redux are provided in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning.
 
+[This post](https://daveceddia.com/react-state-management/) provides a useful summary.
+
 ## Frameworks
 
 React is one tool among many that are needed to produce a fully-formed web application, and it is designed to be fairly stand-alone and to allow you to mix-and-match with other tools. React frameworks, on the other hand, combine many tools to give you an "opinionated" but fully-formed development environment. Frameworks tend to give you ease-of-use at the expense of some flexibility.
