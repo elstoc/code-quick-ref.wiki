@@ -13,6 +13,7 @@ If you haven't used JavaScript in a while, there are a few more modern features 
 - Arrow function syntax
 - Array and Object decomposition
 - The spread and rest operators
+- `async`/`await` as an alternative to the `Promise` syntax, for interacting with APIs
 
 ## TypeScript
 
