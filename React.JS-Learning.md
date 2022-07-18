@@ -60,6 +60,8 @@ CRA uses [`webpack-dev-server`](https://github.com/webpack/webpack-dev-server) t
 
 ## Code Splitting and Lazy Loading
 
+When your React application gets big, you can end up with a lot of bundled code for the end user to download, and this can affect page load times. Code splitting and lazy loading are two techniques that are commonly used to optimize performance. Code splitting is the process of splitting up a large file or module into smaller chunks that can be loaded on-demand. Lazy loading is the process of loading what is needed for the application only when it is needed. These two techniques can be used in isolation, but if you use code splitting to get small file sizes in conjunction with lazy loading to only download those files when needed, you can achieve significant speed improvements. See [the official documentation](https://reactjs.org/docs/code-splitting.html) for a more detailed explanation.
+
 ## Linters and Auto-Formatters
 
 Linting is the automated checking of your source code for programmatic and stylistic errors. This is done by using a lint tool (otherwise known as linter). JavaScript code is commonly linted using [`ESLint`](https://eslint.org), which also provides plugins for most IDEs (such as VSCode). [JSHint](https://jshint.com) is an alternative.
