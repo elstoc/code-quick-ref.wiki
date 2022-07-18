@@ -1,8 +1,10 @@
-This is a list of things you might need/want to learn about building front-end web applications using Javascript and React. If you use [`create-react-app`](https://create-react-app.dev) (CRA) or one of the larger React frameworks, a lot of the details mentioned here are abstracted away for you. However, a good awareness of the deeper details is useful, especially because eventually you will work on projects that have been hand-configured and/or use different toolsets. For an idea of the amount of abstraction involved in CRA, you can try [ejecting it](https://create-react-app.dev/docs/available-scripts#npm-run-eject) and then look at the (very long) `package.json` file that results.
+This is a list of things you might need/want to learn about building front-end web applications using Javascript and React. If you use [`create-react-app`](https://create-react-app.dev) (CRA) or one of the larger React frameworks, a lot of the details mentioned here are abstracted away for you. However, a good awareness of the underlying tools is useful -- you will eventually work on projects that have been hand-configured and/or use different toolsets. For an idea of the amount of abstraction involved in CRA, you can try [ejecting it](https://create-react-app.dev/docs/available-scripts#npm-run-eject) and then look at the (very long) `package.json` and configuration files/scripts that result.
 
 There are a number of guides for "creating react apps without Create React App", such as [this one](https://blog.bitsrc.io/create-react-app-without-create-react-app-b0a5806a92), and some of these guides have been useful in creating this resource list.
 
 Please note that while there are online courses covering all of these subjects, many of them become out-of-date very quickly -- often the home websites of the tools/libraries themselves provide the best and most up-to-date learning resources. What most people need is some sort of ordered list of things to learn, so that is what I have attempted to present here. Since BJSS provides free O'Reilly access on request a lot of the resources I reference here are from O'Reilly Learning.
+
+I can't promise to have fully read/reviewed or even to understand all of the subjects on this page, and I will keep it updated as/when I find better resources.
 
 ## HTML/CSS/SASS
 
@@ -116,11 +118,9 @@ As your React app grows in complexity, you will often find yourself "lifting" st
 
 State management packages like [`redux`](https://redux.js.org) or [`recoil`](https://recoiljs.org) are commonly used for managing complex global states. Summaries of React Context and Redux are provided in [React - The Complete Guide](https://learning.oreilly.com/videos/react-the/9781801812603/) on O'Reilly Learning.
 
-## Building Component Libraries
-
-If you build your own pure, reusable library of components, you can manage them with Component Library tools such as [`storybook`](https://storybook.js.org) and [`ladle`](https://ladle.dev).
-
 ## Frameworks
+
+React is one tool among many that are needed to produce a fully-formed web application, and it is designed to be fairly stand-alone and to allow you to mix-and-match with other tools. React frameworks, on the other hand, tend to combine many tools together to give you an "opinionated" but fully-formed development environment. They tend to give you ease-of-use at the expense of a more fixed way of working.
 
 ### Next.JS
 
@@ -134,10 +134,14 @@ If you build your own pure, reusable library of components, you can manage them 
 
 [Remix](https://remix.run) is a full-stack framework. The developers for this project are also heavily involved in React Router and there is a lot of crossover between these projects.
 
-## Developing Server APIs
+## Building Component Libraries
 
-I'm currently working through [GraphQL in Action](https://learning.oreilly.com/library/view/graphql-in-action/9781617295683/) from O'Reilly Learning and working on my own database/API using [MongoDB](https://www.mongodb.com/languages/mongodb-with-nodejs) and [Apollo Server Express](https://www.apollographql.com/docs/apollo-server/integrations/middleware/#apollo-server-express).
+If you build your own pure, reusable library of components, you can manage them with Component Library tools such as [`storybook`](https://storybook.js.org) and [`ladle`](https://ladle.dev).
 
 ## Accessibility
 
 Screen reader technology, ARIA roles, and integration with Testing Library. The [MDN docs](https://developer.mozilla.org/en-US/docs/Web/Accessibility) look like a good place to start.
+
+## Developing Server APIs
+
+I'm currently working through [GraphQL in Action](https://learning.oreilly.com/library/view/graphql-in-action/9781617295683/) from O'Reilly Learning and working on my own database/API using [MongoDB](https://www.mongodb.com/languages/mongodb-with-nodejs) and [Apollo Server Express](https://www.apollographql.com/docs/apollo-server/integrations/middleware/#apollo-server-express).
