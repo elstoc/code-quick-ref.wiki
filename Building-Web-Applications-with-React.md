@@ -63,7 +63,7 @@ There appear to be a lot of new players in this area (such as [esbuild](https://
 
 While you are developing a React application, you'll want to keep a copy of the site continuously running on your machine, and for that copy to be rebuilt each time you alter your code. As such most build tools also include development servers that can perform hot reloading/refreshing (to allow the development site to update whenever the code changes, while retaining state).
 
-CRA uses [`webpack-dev-server`](https://github.com/webpack/webpack-dev-server) to run its development server and appears to use [`react-refresh-webpack-plugin`](https://github.com/pmmmwh/react-refresh-webpack-plugin) to perform "hot reloading".
+CRA uses [`webpack-dev-server`](https://github.com/webpack/webpack-dev-server) to run its development server and [`react-refresh-webpack-plugin`](https://github.com/pmmmwh/react-refresh-webpack-plugin) to perform "hot reloading".
 
 `parcel` has [its own development server](https://parceljs.org/features/development/) with similar features.
 
