@@ -14,6 +14,10 @@
 
 [Brief article on TDD for bugs and new features](https://medium.com/ssense-tech/test-driven-development-tdd-and-why-people-get-it-wrong-9c8b80536838)
 
+### CI/CD
+
+[Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation](https://learning.oreilly.com/library/view/continuous-delivery-reliable/9780321670250/)
+
 ## Agile
 
 [Clean Agile: Back to Basics](https://learning.oreilly.com/library/view/clean-agile-back/9780135782002/index.xhtml)
