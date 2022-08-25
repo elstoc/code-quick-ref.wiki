@@ -9,6 +9,7 @@
 ### Testing
 
 [Python Testing with pytest](https://learning.oreilly.com/library/view/python-testing-with/9781680509427/)
+[TDD Quick Intro](https://medium.com/ssense-tech/test-driven-development-tdd-and-why-people-get-it-wrong-9c8b80536838)
 
 ## Agile
 
