@@ -10,7 +10,9 @@
 
 [Python Testing with pytest](https://learning.oreilly.com/library/view/python-testing-with/9781680509427/)
 
-[TDD (bugs and new features)](https://medium.com/ssense-tech/test-driven-development-tdd-and-why-people-get-it-wrong-9c8b80536838)
+[Test Driven Development by Example](https://learning.oreilly.com/library/view/test-driven-development/0321146530/)
+
+[Brief article on TDD for bugs and new features](https://medium.com/ssense-tech/test-driven-development-tdd-and-why-people-get-it-wrong-9c8b80536838)
 
 ## Agile
 
